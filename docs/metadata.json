@@ -34,12 +34,12 @@
   ],
   "total_currencies": 30,
   "data_source": "European Central Bank via exchangerate-api.com",
-  "last_updated": "2026-12-16T15:44:34.230515",
-  "total_records": 441,
-  "latest_date": "2026-12-16",
+  "last_updated": "2026-12-17T11:24:28.046340",
+  "total_records": 442,
+  "latest_date": "2026-12-17",
   "date_range": {
     "start": "2025-09-29",
-    "end": "2026-12-16"
+    "end": "2026-12-17"
   },
   "file_sizes": {
     "full_data_mb": 0.07,
